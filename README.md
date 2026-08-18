@@ -1,3 +1,5 @@
+
+
 # 简介 #
 这是一个简单好用且带动画的进度条，如下图：
 
@@ -30,7 +32,7 @@
         <attr name="rp_circleRadius" format="dimension"/><!--小球半径-->
     </declare-styleable>
 
-设置当前进度：
+设置当前进度（`progress` 取值范围为 0-100）：
 
 	mProgressBar.setProgress(progress);
 
